@@ -72,7 +72,7 @@ h1 {
 
 .main-banner {
     
-    background-image: url(/images/hosting-company-01.png), linear-gradient(to right, #0a57fd 0%, #598eff 100%);
+    background-image: url(images/hosting-company-01.png), linear-gradient(to right, #0a57fd 0%, #598eff 100%);
     background-size: contain;
     background-position: center bottom 0px;
     background-repeat: no-repeat ;
@@ -504,7 +504,7 @@ hr {
 }
 
 .chat-container {
-    background-image: url(/images/hosting-company-02.png), linear-gradient(150deg, #ffbe62 0%, #ffd76a 100%) ;
+    background-image: url(images/hosting-company-02.png), linear-gradient(150deg, #ffbe62 0%, #ffd76a 100%) ;
     background-size: contain;
     background-position: center top;
     background-repeat: no-repeat;
@@ -546,7 +546,7 @@ hr {
     width: 100%;
     position: relative;
     height: 100px;
-    background-image: url('/images/hosting.svg');
+    background-image: url('images/hosting.svg');
 }
 
 .fa-check-circle {
@@ -609,7 +609,7 @@ hr {
     padding-top: 2rem;
     line-height: 2rem;
     font-size: 1.125rem;
-    background: url('/images/hosting-company-04.png') no-repeat bottom;
+    background: url('images/hosting-company-04.png') no-repeat bottom;
 
 }
 
@@ -665,20 +665,20 @@ hr {
 }
 
 .blue-card {
-    background-image: url(/images/hosting-company-06.png), linear-gradient(to right, #0a57fd 0%, #598eff 100%);
+    background-image: url(images/hosting-company-06.png), linear-gradient(to right, #0a57fd 0%, #598eff 100%);
     background-size: 100%;
     
 }
 
 .yellow-card {
-    background-image: url(/images/hosting-company-07-1.png), linear-gradient(150deg, #ffba61 0%, #ffdc71 100%);
+    background-image: url(images/hosting-company-07-1.png), linear-gradient(150deg, #ffba61 0%, #ffdc71 100%);
     background-size: 100%;
     
 }
 
 .main-free__period {
     background-size: contain;
-    background-image: url(/images/hosting-company-11.png), linear-gradient(to right, #0a57fd 0%, #598eff 100%);
+    background-image: url(images/hosting-company-11.png), linear-gradient(to right, #0a57fd 0%, #598eff 100%);
     background-position: center top ;
     position: relative;
     padding-top: 2.25rem;
