@@ -60,6 +60,10 @@ a { font-family: 'Poppins', sans-serif;
     font-weight: 600;
 }
 
+#shopping-icon {
+    display: none;
+}
+
 h1 {
     font-family: 'Rubik', sans-serif;
     font-weight: 500;
@@ -959,8 +963,10 @@ footer {
     }
 
     .clients-items {
+        margin: auto;
         flex-direction: column;
         gap: 0;
+        width: 90%;
     }
 
     .support-cards {
@@ -972,11 +978,14 @@ footer {
     }
 
     .free-period {
+        padding: 0 0 ;
+        margin: auto;
         margin-top: 6.25rem;
+        width: 80%;
     }
 
     .footer-items{
-        
+        padding: 1rem 0;
         margin: auto;
         justify-content: center;
     }
@@ -984,5 +993,9 @@ footer {
     .footer-item {
         display: none;
     }
+
+    #shopping-icon {
+    display: flex;
+}
 }
 
